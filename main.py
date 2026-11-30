@@ -1,3 +1,4 @@
+# Entry program for a make.fun one-line contest.
 LINE = "Dipping hot fries in a cold milkshake is not chaos: salt sharpens the sweet, the heat melts the shake into a sauce, and crisp-meets-creamy is the whole point. It is a duet, not an accident."
 
 
